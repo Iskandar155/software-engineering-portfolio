@@ -36,11 +36,6 @@ A student financial management application developed using Flutter.
 
 [View Project](./04-Student-Financial-App)
 
-### 05. My Johor Trails
-A tourism website developed using HTML, CSS and JavaScript.
-
-[View Project](./05-My-Johor-Trails)
-
 ## Technical Skills
 
 - Manual Software Testing
