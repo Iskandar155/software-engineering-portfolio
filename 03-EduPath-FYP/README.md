@@ -51,6 +51,14 @@ The system uses a decision tree approach to guide students in identifying suitab
 
 An educational guidance system that provides structured academic roadmaps to help students understand and plan their future educational journey.
 
+## Project Gallery
+
+[View System Screenshots](./Screenshots)
+
+## System Design
+
+[View System Design Diagrams](./System-Design)
+
 ---
 
 [Back to Main Portfolio](../README.md)
