@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-A mobile application developed using Flutter to help students manage their personal finances and daily expenses.
+A mobile application developed using Flutter to help students manage and monitor their personal finances.
 
 ## Project Information
 
@@ -10,13 +10,13 @@ A mobile application developed using Flutter to help students manage their perso
 - Platform: Mobile Application
 - Framework: Flutter
 - Programming Language: Dart
-- My Contribution: Transaction Module
+- My Contribution: View Financial Record Module
 
 ## My Roles and Responsibilities
 
-- Developed the Transaction Module using Flutter.
-- Designed the user interface for the transaction section.
-- Implemented transaction-related functionality.
+- Developed the View Financial Record module using Flutter.
+- Implemented the functionality for displaying financial records.
+- Contributed to the development of the student financial management application.
 - Collaborated with team members during application development.
 
 ## Tools and Technologies
@@ -27,14 +27,14 @@ A mobile application developed using Flutter to help students manage their perso
 ## Skills Gained
 
 - Mobile Application Development
-- User Interface Design
 - Flutter and Dart Programming
+- Financial Data Presentation
 - Problem-Solving
 - Teamwork
 
 ## Project Outcome
 
-Gained practical experience in developing a mobile application module and collaborating with team members in a software development project.
+Gained practical experience in developing a mobile application module for displaying financial records and working collaboratively in a software development project.
 
 ---
 
